@@ -6,6 +6,13 @@
 source .venv/Scripts/activate
 ```
 
+## Runserver
+
+```bash
+python manage.py runserver
+```
+
+
 ## Git
 
 - Initial Project
