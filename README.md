@@ -19,6 +19,12 @@ python manage.py makemigrations
 python manage.py migrate
 ```
 
+## Shell python
+
+```bash
+python manage.py shell
+```
+
 ## Git
 
 - Initial Project
